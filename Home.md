@@ -12,4 +12,5 @@ Existing Support Packs App:
 ### Internal routes
 
 **/home** - Core of the application with search filters
+
 **/resources** - List all loaded guidances
