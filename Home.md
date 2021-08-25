@@ -1,16 +1,14 @@
 # Welcome to the support-packs wiki!
 
-## Routes
+## Documentation
 
-**/:supportpack_name**
-Redirects to the corresponding Support Packs App
 
 Existing Support Packs App:
-* /melsp - **Monitoring, Evaluation and Learning Support Pack**
-* /dmsp - **Data Management Support Pack**
 
-### Internal routes
+**Monitoring, Evaluation and Learning Support Pack**
+Guidelines - [https://melsp.cgiar.org/guidelines](https://melsp.cgiar.org/guidelines)
 
-**/home** - Core of the application with search filters
 
-**/resources** - List all loaded guidances
+**Data Management Support Pack**
+Guidelines - [https://dmsp.ccafs.cgiar.org/guidelines](https://dmsp.ccafs.cgiar.org/guidelines)
+Statistics - [https://dmsp.ccafs.cgiar.org/stats](https://dmsp.ccafs.cgiar.org/stats)
